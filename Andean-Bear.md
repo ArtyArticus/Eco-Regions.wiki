@@ -7,7 +7,7 @@ The Andean Bear can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evo
 
 ### **Care**
 
-The Andean Bear has 17 hearts (34 points) of health, can deal 2 hearts of damage, and drops 1 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 1 leather upon death.
+The Andean Bear has 17 hearts (34 points) of health, can deal 2 hearts of damage, and drops 1 [Medium Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 1 leather upon death.
 
 Andean Bear are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of basically anything .
 
