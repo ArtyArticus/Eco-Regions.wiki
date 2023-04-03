@@ -9,11 +9,11 @@ The Andean Bear can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evo
 
 The Andean Bear has 17 hearts (34 points) of health, can deal 2 hearts of damage, and drops 1 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 1 leather upon death.
 
-Andean Bear are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of basically anything .
+Andean Bear are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of basically anything .
 
 Andean Bear can use the [Boomer Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Boomer-Ball) , [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Sprinkler),[Tire Swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Tire-Swing) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Andean Bear are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Vines. As Medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 mins In Game), and give birth to 1-3 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Andean Bear are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Porkchops. As Medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 mins In Game), and give birth to 1-3 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
