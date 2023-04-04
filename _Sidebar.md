@@ -1,7 +1,7 @@
 ### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
 
 - [Andean Bear](https://github.com/ArtyArticus/Eco-Regions/wiki/Andean-Bear)
-- [Marmoset](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Marmoset)
+- [Marmoset](https://github.com/ArtyArticus/Eco-Regions/wiki/Marmoset)
 - [Guanaco](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Guanaco)
 - [Giant Otter](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Giant-Otter)
 - [Greater Rhea](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Greater-Rhea)
