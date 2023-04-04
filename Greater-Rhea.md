@@ -12,7 +12,7 @@ The Greater Rhea has 21 hearts (42 points) of health, can deal 3 hearts of damag
 
 Greater Rhea are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with varied food needs. They eat a [Herbivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of various plants and leaves.
 
-Greater Rhea can use the [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Hanging-Browse) & [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Sprinkler)enrichment item.
+Greater Rhea can use the [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Hanging-Browse) & [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Sprinkler) enrichment items.
 
 Greater Rhea are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Grass. As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
