@@ -16,4 +16,4 @@
 
 - [Tetra](https://github.com/ArtyArticus/Eco-Regions/wiki/Tetra)
 - [Grouper](https://github.com/ArtyArticus/Eco-Regions/wiki/Grouper)
-- [Peacock-Bass](https://github.com/ArtyArticus/Eco-Regions/wiki/Peacock Bass)
+- [Peacock-Bass](https://github.com/ArtyArticus/Eco-Regions/wiki/Peacock-Bass)
