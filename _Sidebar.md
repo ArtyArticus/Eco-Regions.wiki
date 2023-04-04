@@ -14,6 +14,6 @@
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
-- [Tetra](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tetra)
-- [Grouper](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Grouper)
-- [Peacock-Bass](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Peacock-Bass)
+- [Tetra](https://github.com/ArtyArticus/Eco-Regions/wiki/Tetra)
+- [Grouper](https://github.com/ArtyArticus/Eco-Regions/wiki/Grouper)
+- [Peacock-Bass](https://github.com/ArtyArticus/Eco-Regions/wiki/Peacock Bass)
