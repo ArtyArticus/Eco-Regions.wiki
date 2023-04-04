@@ -1,8 +1,8 @@
 ### **Spawning and Taming**
 
-Guanaco are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) & [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) biomes. They spawn in groups of up to 4. Males are uncommon and have a 1:3 chance of spawning. Guanaco are not sexually dimorphic.
+Guanaco are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) & [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) biomes. They spawn in groups of up to INSERT AMOUNT HERE. Males are uncommon and have a 1:3 chance of spawning. Guanaco are not sexually dimorphic.
 
-The Guanaco is a [Medium(https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animal and is harmless if left alone.
+The Guanaco is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animal and is harmless if left alone.
 
 The Guanaco can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
