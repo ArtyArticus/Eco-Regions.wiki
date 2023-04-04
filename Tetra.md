@@ -20,7 +20,7 @@ Tetras can be bred with [Earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/I
 
 ### **Variants**
 
-The Discus Fish has 10 variants.
+Tetras have 10 variants.
 
 | Neon| Lemon|Congo|Emperor|Bleeding Heart|Penguin|Serpae|Rummy Nose| Redfin|Mexican Blind |
 -- | --| --|  --| --|  --| --| --|  --|  --|
