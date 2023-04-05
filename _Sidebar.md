@@ -5,7 +5,7 @@
 - [Guanaco](https://github.com/ArtyArticus/Eco-Regions/wiki/Guanaco)
 - [Giant Otter](https://github.com/ArtyArticus/Eco-Regions/wiki/Giant-Otter)
 - [Greater Rhea](https://github.com/ArtyArticus/Eco-Regions/wiki/Greater-Rhea)
-- [Bush Dog](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Bush-Dog)
+- [Bush Dog](https://github.com/ArtyArticus/Eco-Regions/wiki/Bush-Dog)
 - [Southern Tamantuda](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Southern-Tamantuda)
 - [Tegu](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tegu)
 - [Manakin](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Manakin)
