@@ -1,25 +1,17 @@
 DEV TEAM
 
 Arty
-* 
 
 LleoZCL
-* 
 
 Platinum
-* 
 
 Spiggity
-* 
 
 Arzher
-* 
 
-HelloCrossy
-* 
+HelloCrossy (Wiki Pages)
 
-Mnesikos
-* 
+Mnesikos (Coding)
 
 LuzimBR
-* 
