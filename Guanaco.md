@@ -14,7 +14,7 @@ Guanaco are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
 
 Guanaco can use the [Hanging-Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Hanging-Browse) and [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Sprinkler) enrichment items.
 
-Guanaco are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with wheat. As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Guanaco are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with wheat. As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1-2 babies that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
