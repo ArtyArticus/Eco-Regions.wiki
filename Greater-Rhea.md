@@ -14,7 +14,7 @@ Greater Rhea are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#
 
 Greater Rhea can use the [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Hanging-Browse) & [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Sprinkler) enrichment items.
 
-Greater Rhea are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Grass. As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Greater Rhea are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Grass. As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1-5 babies that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
