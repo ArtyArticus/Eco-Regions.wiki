@@ -14,7 +14,7 @@ Tegu are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) an
 
 Tegu can use the [Heat Rock](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Heat-Rock) & [Heat Lamp](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#heat-lamp) enrichment items.
 
-Tegu are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Rabbit. As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-2 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Tegu are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Rabbit. As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-3 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
