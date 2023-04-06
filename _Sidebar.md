@@ -8,7 +8,7 @@
 - [Bush Dog](https://github.com/ArtyArticus/Eco-Regions/wiki/Bush-Dog)
 - [Southern Tamantuda](https://github.com/ArtyArticus/Eco-Regions/wiki/Southern-Tamantuda)
 - [Tegu](https://github.com/ArtyArticus/Eco-Regions/wiki/Tegu)
-- [Manakin](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Manakin)
+- [Manakin](https://github.com/ArtyArticus/Eco-Regions/wiki/Manakin)
 - [Screamer](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Screamer)
 - [Kinkajou](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Kinkajou)
 
