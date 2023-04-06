@@ -14,7 +14,7 @@ Southern Tamantuda are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-
 
 Southern Tamantuda can use the [Tire Swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Tire-swing), [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#rope), [Branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#branch) & [Puzzle Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#puzzle-feeder) enrichment items.
 
-Southern Tamantuda are a [High](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Termites](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#termite). As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-2 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Southern Tamantuda are a [High](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Termites](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#termite). As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1 baby that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
