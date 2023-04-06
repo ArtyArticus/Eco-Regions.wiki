@@ -1,4 +1,4 @@
-_**DEV TEAM**_
+_**DEV TEAM:**_
 
 Arty
 
@@ -10,8 +10,11 @@ Spiggity
 
 Arzher
 
+LuzimBR
+
+
+_**Other:**_
+
 HelloCrossy (Wiki Pages)
 
 Mnesikos (Coding)
-
-LuzimBR
