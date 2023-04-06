@@ -14,7 +14,7 @@ Bush Dog are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size
 
 Bush Dog can use the [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Sprinkler) & [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#scratching-post) enrichment items.
 
-Bush Dog are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Mutton. As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-2 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Bush Dog are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Mutton. As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-3 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
