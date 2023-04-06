@@ -14,7 +14,7 @@ Giant Otter are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#
 
 Giant Otters can use the [Puzzle-Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Puzzle-Feeder) and [Tire swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Tire-Swing) enrichment items.
 
-Giant Otters are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Cod. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2-3 babies, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Giant Otters are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Cod. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 1-6 babies, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
