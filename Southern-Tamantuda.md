@@ -8,7 +8,7 @@ The Southern Tamantuda can be tamed with [Insectivore Kibble](https://github.com
 
 ### **Care**
 
-The Southern Tamantuda have 7 hearts (14 points) of health and deal 1 heart of damage. It drops [1 Small Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat) and [1 termite](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#termite).
+The Southern Tamantuda have 6 hearts (12 points) of health and deal 1 heart of damage. It drops [1 Small Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat) and [1 termite](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#termite).
 
 Southern Tamantuda are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Insectivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of insects, arachnids and more!
 
