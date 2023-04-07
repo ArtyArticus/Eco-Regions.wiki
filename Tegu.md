@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-The Tegu is a [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) & [Tropical Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tropical-alpine) biomes. They spawn in groups of up INSERT AMOUNT HERE. Males are equally as common as females. The Tegu is not sexually dimorphic.
+The Tegu is a [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) & [Tropical Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tropical-alpine) biomes. They spawn individually. Males are equally as common as females. The Tegu is not sexually dimorphic.
 
 The Tegu is a [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animals
 
@@ -8,7 +8,7 @@ The Tegu can be tamed with [Omnivore Kibble](https://github.com/ZAWA-Evolved/ZAW
 
 ### **Care**
 
-The Tegu have 7 hearts (14 points) of health and deal 1.5 hearts of damage. It drops [1 Small Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat) & 1 leather.
+The Tegu have 6 hearts (12 points) of health and deal 1.5 hearts of damage. It drops [1 Small Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat) & 1 leather.
 
 Tegu are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Insectivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of grubs & insects.
 
