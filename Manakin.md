@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Manakin are [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest), [Dry Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-forest), [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Temperate Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) & [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of INSERT AMOUNT HERE. Males are equally as common as females. Manakin are not sexually dimorphic.
+Manakin are [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest), [Dry Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-forest), [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Temperate Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) & [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of up tp 2. Males are equally as common as females. Manakin are not sexually dimorphic.
 
 Manakin are [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed), [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals.
 
@@ -8,7 +8,7 @@ Manakin can be tamed with [Insectivore Kibble](https://github.com/ZAWA-Evolved/Z
 
 ### **Care**
 
-Manakin have 4 hearts (8 points) of health, can deal 0.5 hearts of damage, and drop [1 Small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat)& 3 Feathers.
+Manakin have 3 hearts (6 points) of health, can deal 0.5 hearts of damage, and drop [1 Small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat)& 3 Feathers.
 
 Manakin are [Tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Insectivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet). 
 
