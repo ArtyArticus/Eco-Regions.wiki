@@ -1,6 +1,6 @@
 ### **Spawning and taming**
 
-Tetras are [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in ponds, lakes and other water features in [Slow Freshwater](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#slow-freshwater) biomes. They always spawn in schools of INSERT AMOUNT fish.
+Tetras are [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in ponds, lakes and other water features in [Slow Freshwater](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#slow-freshwater) biomes. They always spawn in schools of 2-4 fish.
 
 As ambient, [Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals, they can be [Picked Up](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#bare-hand-capture) without issue. They can also be picked up in a bucket. As [Fast ](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed animals, it may take you a couple tries.
 
