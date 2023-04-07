@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-The Kinkajou is an [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) & [Wet Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn in groups of up INSERT AMOUNT HERE. Males are equally as common as females. The Kinkajou is not sexually dimorphic.
+The Kinkajou is an [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) & [Wet Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn individually or in pairs. Males are equally as common as females. The Kinkajou is not sexually dimorphic.
 
 The Kinkajou are [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals
 
@@ -12,7 +12,7 @@ The Kinkajou has 5 hearts (10 points) of health and deal 0.5 hearts of damage. I
 
 Kinkajou are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of various plants and greenery.
 
-Kinkajou can use the [Branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Branch) & [Climbing Vine](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#climbing-vine, [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Rope) & [Tire Swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Tire-swing) enrichment items.
+Kinkajou can use the [Branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Branch) & [Climbing Vine](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#climbing-vine), [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Rope) & [Tire Swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Tire-swing) enrichment items.
 
 Kinkajou are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Melon. As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-3 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
