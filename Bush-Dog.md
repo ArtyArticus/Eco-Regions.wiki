@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-The Bush Dog is a [Super Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) & [Tropical Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tropical-alpine) biomes. They spawn in groups of up INSERT AMOUNT HERE. Males are rarer and have a 1:3 chance of spawning. The Bush Dog is not sexually dimorphic.
+The Bush Dog is a [Super Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) & [Tropical Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tropical-alpine) biomes. They spawn in groups of 2-3. Males are rarer and have a 1:3 chance of spawning. The Bush Dog is not sexually dimorphic.
 
 The Bush Dog are [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animals
 
@@ -8,7 +8,7 @@ The Bush Dog can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolve
 
 ### **Care**
 
-The Bush Dog have 7 hearts (14 points) of health and deal 1.5 hearts of damage. It drops [2 Small Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat).
+The Bush Dog have 6 hearts (12 points) of health and deal 1.5 hearts of damage. It drops [2 Small Meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat).
 
 Bush Dog are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Small Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of various meats.
 
