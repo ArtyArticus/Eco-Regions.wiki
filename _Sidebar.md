@@ -11,9 +11,9 @@
 - [Manakin](https://github.com/ArtyArticus/Eco-Regions/wiki/Manakin)
 - [Screamer](https://github.com/ArtyArticus/Eco-Regions/wiki/Screamer)
 - [Kinkajou](https://github.com/ArtyArticus/Eco-Regions/wiki/Kinkajou)
+- [Grouper](https://github.com/ArtyArticus/Eco-Regions/wiki/Grouper)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
 - [Tetra](https://github.com/ArtyArticus/Eco-Regions/wiki/Tetra)
-- [Grouper](https://github.com/ArtyArticus/Eco-Regions/wiki/Grouper)
 - [Peacock-Bass](https://github.com/ArtyArticus/Eco-Regions/wiki/Peacock-Bass)
