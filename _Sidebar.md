@@ -6,7 +6,7 @@
 - [Giant Otter](https://github.com/ArtyArticus/Eco-Regions/wiki/Giant-Otter)
 - [Greater Rhea](https://github.com/ArtyArticus/Eco-Regions/wiki/Greater-Rhea)
 - [Bush Dog](https://github.com/ArtyArticus/Eco-Regions/wiki/Bush-Dog)
-- [Southern Tamantuda](https://github.com/ArtyArticus/Eco-Regions/wiki/Southern-Tamandua)
+- [Southern Tamandua](https://github.com/ArtyArticus/Eco-Regions/wiki/Southern-Tamandua)
 - [Tegu](https://github.com/ArtyArticus/Eco-Regions/wiki/Tegu)
 - [Manakin](https://github.com/ArtyArticus/Eco-Regions/wiki/Manakin)
 - [Screamer](https://github.com/ArtyArticus/Eco-Regions/wiki/Screamer)
