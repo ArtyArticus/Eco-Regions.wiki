@@ -1,20 +1,19 @@
 ### **Spawning and Taming**
 
-The Grouper Is A [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-savannah) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Serval is not sexually dimorphic.
+The Grouper Is A [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Pelagic Ocean](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#pelagic-ocean) & [Warm Ocean](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#warm-ocean) biomes. They spawn individually or in groups of two.
 
-The Grouper is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#aggressive) animal and will bite if approached!
+The Grouper is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#neutral) fish.
 
-The Grouper can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+The Grouper can be tamed with [Piscivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
 ### **Care**
 
-The Grouper has 14 hearts (28 points) of health, can deal _ hearts of damage, and drop ___ upon death.
+The Grouper has 3 hearts (6 points) of health, can deal 0.5 hearts of damage, and drop Raw Grouper upon death.
 
-Grouper are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with tricky food needs. They eat a [___ diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of ___!
+Grouper are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with tricky food needs. They eat a [Piscivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of fish, crustaceans and cephalopods.
 
-Grouper can use the [___](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball) and [___](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Grouper are a [___](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Tropical Fish. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2-3 babies, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Grouper are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Tropical Fish. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 1 baby, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
