@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-The Red River Hog is an [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest), [Wet Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) & [Slow Fresh Water]([Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest)) biomes. They spawn in pairs or in groups. Males are uncommon and have a have a 1:3 chance of spawning. The Red River Hog is sexually dimorphic.
+The Red River Hog is an [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest), [Wet Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) & [Slow Fresh Water](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#slow-fresh-water) biomes. They spawn in pairs or in groups. Males are uncommon and have a have a 1:3 chance of spawning. The Red River Hog is sexually dimorphic.
 
 The Red River Hog are [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animals
 
