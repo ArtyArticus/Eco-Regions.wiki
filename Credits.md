@@ -1,20 +1,15 @@
-_**DEV TEAM:**_
+Eco is lucky to have an amazing team of Developers and helpers that have greatly helped us! Here are the people that hav contributed to our add-on:
 
-Arty
+**Developers**
+- Arty
+- Arzher
+- LLeoZCL
+- SpiggitySpag
 
-LleoZCL
+**Helpers**
+- Mnesikos
+- HelloCrossy67
 
-Platinum
-
-Spiggity
-
-Arzher
-
-LuzimBR
-
-
-_**Other:**_
-
-HelloCrossy (Wiki Pages)
-
-Mnesikos (Coding)
+**Other Notable:**
+- LuzimBR
+- Platinum 
