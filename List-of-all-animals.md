@@ -11,7 +11,7 @@ Release 1 (r1)
 * [[African Cape Porcupine]]
 * [[Bush Dog]]
 * [[Slow Loris]] (Pygmy, Bengal)
-* [[Mongoose]] (Egyptian, Banded, Yellow, Ring Tailed)
+* [[Mongoose]] (Egyptian, Banded, Yellow, Narrow Striped)
 * [[Red River Hog]]
 * [[Giant Otter]]
 * [[Greater Rhea]]
