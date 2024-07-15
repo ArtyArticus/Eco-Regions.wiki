@@ -1,4 +1,4 @@
-| Eco Roster | With over **20 entities, and nearly 100 individual animal species** to collect! |
+| Eco Roster | With **10 entities and over 15 species** to collect! |
 | --- | --- |
 |  | There are several pages listing all available animals in the mod, sorted **by attribute**:<br><br>• [[List of animals by biome]]<br>• [[List of animals by conservation status]]<br>• [[List of animals by region]]<br>• [[List of animals by size]]<br>• [[List of animals by temperament]]<br>• [[List of animals by type]]<br><br>You can also view a list of animals sorted by [[diets]]! |
 
