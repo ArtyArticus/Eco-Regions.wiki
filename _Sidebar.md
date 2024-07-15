@@ -1,5 +1,6 @@
-### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
+### **[[Home]]**
 
+# **[[Animals|List-of-all-animals]]**
 - [[Andean Bear]]
 - [[African Cape Porcupine]]
 - [[Bush Dog]]
@@ -9,7 +10,4 @@
 - [[Giant Otter]]
 - [[Greater Rhea]]
 - [[Blackbuck]]
-
-### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
-
 - [[Peacock Bass]]
