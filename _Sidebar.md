@@ -11,6 +11,8 @@
 - [[Greater Rhea]]
 - [[Blackbuck]]
 - [[White Rhinoceros]]
+- [[Red-Legged Seriema]]
+- [[Reeve's Muntjac]]
 
 # **[[Ambients|List-of-all-animals]]**
 - [[Peacock Bass]]
