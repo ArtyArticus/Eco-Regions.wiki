@@ -1,5 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 
 ## Spawning and taming
 Blackbuck are an [[rare|Animal-stats#rarity]] spawn in [[dry savanna|List-of-animals-by-biome#dry-savanna]] & [[dry grassland biomes|List-of-animals-by-biome#dry-grassland]]. They spawn in herds of 3-4 individuals. Males are rarer thank females, with only a 20% chance of spawning. Blackbuck are sexually dimorphic.
