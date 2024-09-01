@@ -9,6 +9,6 @@ Versions needed:
 * Minecraft: 1.16.5
 * Forge: [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
 
-Eco Region's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/eco-regions>
+Eco Region's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/eco-regions-zawa-add-on>
 
 NEVER download ZAWA or its addons from any website that isn't curseforge.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
