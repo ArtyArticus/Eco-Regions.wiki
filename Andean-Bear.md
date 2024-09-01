@@ -6,7 +6,8 @@ Andean bears are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of
 
 Andean bears are a [[medium-speed|Animal-stats#speed]], [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, elephants will ignore players and return to their regular behavior.
 
-Their territorial nature means Andean bears are not an animal to be approached without purpose. Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue the whole herd to prevent being attacked by herdmates while capturing one animal. Andean bears can only be captured and transported with [[capture cages|Animal-capture#capture-cage]].
+Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue these quick, territorial predators. Andean bears can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]]. 
+
 
 Andean bears can be tamed with [[omnivore kibble|Animal-stats#kibble]].
 
