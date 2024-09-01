@@ -1,5 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 
 ## Spawning and taming
 Andean bears are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] & [[tropical alpine biomes|List-of-animals-by-biome#tropical alpine]]. They spawn individually. Males and females are equally likely to spawn and are not sexually dimorphic.
