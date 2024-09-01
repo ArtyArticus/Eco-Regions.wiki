@@ -1,6 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
-
 ## Spawning and taming
 Bush dogs are [[Super rare|Animal-stats#rarity]] spawns in [[wet rainforest biomes|List-of-animals-by-biome#wet rainforest]]. They always spawn in groups of 2-3. Male bush dogs have a 25% chance of spawning and are not sexually dimorphic.
 
