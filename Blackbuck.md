@@ -2,11 +2,9 @@
 
 
 ## Spawning and taming
-Blackbuck are an [[uncommon|Animal-stats#rarity]] spawn in [[dry forest biomes|List-of-animals-by-biome#dry-forest]]. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
+Blackbuck are an [[rare|Animal-stats#rarity]] spawn in [[dry savanna|List-of-animals-by-biome#dry-savanna]] & [[dry grassland biomes|List-of-animals-by-biome#dry-grassland]]. They spawn in herds of 3-4 individuals. Males are rarer thank females, with only a 20% chance of spawning. Blackbuck are sexually dimorphic.
 
-Blackbuck are a [[slow|Animal-stats#speed]], [[neutral|Animal-stats#neutral]]; they will not attack the player unless their young are threatened. They can be [[picked up|Animal-capture#bare-hand-capture]] with a right click without issue. 
-
-Of all animals in ZAWA: Evolved, koalas are one of the least difficult to capture. Once found, they can be picked up and moved with ease by the player without any [[tranquilizing|Animal-capture#tranquilizer-gun]] or extra items. 
+Blackbuck are a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#neutral]]; they will not attack the player unless their young are threatened.
 
 Blackbuck can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
