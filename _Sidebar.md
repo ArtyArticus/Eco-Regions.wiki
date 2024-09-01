@@ -1,18 +1,18 @@
 ### **[[Home]]**
 
 # **[[Animals|List-of-all-animals]]**
-- [[Andean Bear]]
 - [[African Cape Porcupine]]
+- [[Andean Bear]]
+- [[Blackbuck]]
 - [[Bush Dog]]
-- [[Slow Loris]]
-- [[Mongoose]]
-- [[Red River Hog]]
 - [[Giant Otter]]
 - [[Greater Rhea]]
-- [[Blackbuck]]
-- [[White Rhinoceros]]
+- [[Mongoose]]
+- [[Slow Loris]]
 - [[Red-Legged Seriema]]
+- [[Red River Hog]]
 - [[Tree Kangaroo]]
+- [[White Rhinoceros]]
 
 # **[[Ambients|List-of-all-animals]]**
 - [[Peacock Bass]]
