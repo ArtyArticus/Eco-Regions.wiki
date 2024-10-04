@@ -10,7 +10,7 @@ Peacock bass have 2 heart (4 points) of health, can deal 0 hearts of damage, and
 
 As ambient animals, they do not need specialized care. 
 
-Peacock bass can be bred with **[[earthworms]]**.
+Peacock bass can be bred with [[earthworms]].
 
 ## Usage
 **Peacock bass** is a food item obtained from peacock bass when killed, and is part of several [[diets]] to feed tamed animals.
