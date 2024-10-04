@@ -9,8 +9,8 @@
 - [[Greater Rhea]]
 - [[Mongoose]]
 - [[Slow Loris]]
-- [[Red-Legged Seriema]]
 - [[Red River Hog]]
+- [[Red-Legged Seriema]]
 - [[White Rhinoceros]]
 
 # **[[Ambients|List-of-all-animals]]**
