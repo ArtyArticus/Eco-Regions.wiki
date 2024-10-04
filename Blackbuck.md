@@ -14,6 +14,7 @@ Blackbuck are [[medium|Animal-stats#Size]] animals with modest food needs. They 
 Blackbuck can use [[scratching-post|Items#scratching-post]], [[salt lick|Blocks#salt-lick]], and [[apple ice treat|Items#ice-treats]] enrichment items.
 
 Blackbuck are a [[high|Animal-breeding]] fertility species, and can be bred with **hay bales**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 4-5 pups that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
