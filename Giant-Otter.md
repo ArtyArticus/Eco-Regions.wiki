@@ -1,5 +1,5 @@
 ## Spawning and taming
-Giant otters are [[rare|Animal-stats#rarity]] spawns in [[Slow freshwater biomes|List-of-animals-by-biome#slow-freshwater]]. They always spawn in groups of 2. Male & female giant otters have an equal chance of spawning and are not sexually dimorphic.
+Giant otters are [[rare|Animal-stats#rarity]] spawns in [[slow freshwater biomes|List-of-animals-by-biome#slow-freshwater]]. They always spawn in groups of 2. Male & female giant otters have an equal chance of spawning and are not sexually dimorphic.
 
 The giant otter is a [[medium|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
