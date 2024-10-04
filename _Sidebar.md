@@ -11,7 +11,6 @@
 - [[Slow Loris]]
 - [[Red-Legged Seriema]]
 - [[Red River Hog]]
-- [[Tree Kangaroo]]
 - [[White Rhinoceros]]
 
 # **[[Ambients|List-of-all-animals]]**
