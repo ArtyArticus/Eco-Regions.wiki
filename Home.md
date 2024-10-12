@@ -4,6 +4,8 @@ This is the **official Eco - Regions wiki**! It is maintained by Crossy, and (sh
 
 Looking around the wiki, you may find empty or missing pages. This is intended! Information will not be updated until it has made a public release or reveal. :) Enjoy speculating on anything that may be `REDACTED`!
 
+Both Eco and the Wiki are WIPs at the moment, for the reason of, we are lazy developers and most of the time its just 2 of us :) SO, if you see missing babies, pages, links, images or outdated models please do not report it as a bug, cuz we know already xD
+
 ## How to download
 Versions needed:
 * Minecraft: 1.16.5
