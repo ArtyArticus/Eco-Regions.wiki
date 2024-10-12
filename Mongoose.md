@@ -1,5 +1,5 @@
 ## Spawning and taming
-Mongoose are [[common|Animal-stats#rarity]] spawns in [[wet savannah |List-of-animals-by-biome#wet-savannah]] (Yellow, Banded, Egyptian) & [[dry forest biomes |List-of-animals-by-biome#dry forest]] (Narrow Striped). They always spawn in groups of 3-5. Male & female mongoose have an equal chance of spawning and are not sexually dimorphic.
+Mongoose are [[common|Animal-stats#rarity]] spawns in [[wet savannah |List-of-animals-by-biome#wet-savannah]] (Yellow, Banded, Egyptian) & [[dry forest |List-of-animals-by-biome#dry forest]] (Narrow Striped)biomes .They always spawn in groups of 3-5. Male & female mongoose have an equal chance of spawning and are not sexually dimorphic.
 
 The mongoose is a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
