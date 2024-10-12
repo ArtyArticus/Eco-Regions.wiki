@@ -1,7 +1,7 @@
 ## Spawning and taming
 Red legged seriema are [[uncommon|Animal-stats#rarity]] spawns in [[tropical alpine biomes|List-of-animals-by-biome#tropical-alpine]]. They spawn in groups of 1-2. Males have a 33% chance of spawning, and they are not sexually dimorphic.
 
-The Red legged seriema is a [[small|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; it will acknowledge players, but not attack them unless hit.
+The Red legged seriema is a [[medium speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; it will acknowledge players, but not attack them unless hit.
 
 Red legged seriema can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]].
 
