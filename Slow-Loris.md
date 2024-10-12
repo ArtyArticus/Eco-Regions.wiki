@@ -1,6 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
-
 ## Spawning and taming
 Slow loris are a [[super rare|Animal-stats#rarity]] spawn in [[dry rainforest|List-of-animals-by-biome#dry rainforest]] & [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They always spawn alone. Males have a 33% chance of spawning, and are not sexually dimorphic.
 
