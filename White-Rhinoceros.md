@@ -18,7 +18,16 @@ White rhinoceros can use [[sprinkler|Items#sprinkler]], [[salt lick|Items#salt-l
 White rhinoceros are a [[medium|Animal-breeding]] fertility species, and can be bred with **hay bales**. As giant-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 88000 ticks, and give birth to 1 calf that will take 7 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+
+The white rhinoceros live in small groups and should be housed with multiple individuals. 
+
+White rhinos exist on the African Savannah and need clear open exhibits within given space to graze. Rhinoceros are destructive in nature and this should be taken into account when constructing their habitats. Trees and foliage within reach will either be eaten or destroyed if not out of reach. Logs however can be a great option for enrichment. 
+
+White rhinoceros are considered peaceful unless provoked making them common for mixed species exhibits. Rhinos commonly coexist well with Grevy’s zebra, giraffe, lowland nyala and even hornbill. Less commonly they have been known to be housed with cheetah, but caretakers should proceed with caution. However, the key for mixing rhinoceros with other species is creating safe in-accessible spaces for the non-rhinoceros inhabitants. 
+
+Similar to elephants, rhinos require strong impenetrable fences or ditches to deter escapes and zoo guests. Using pillars with one-block gaps can also keep adult rhinos inside, however may not hold juveniles or some hoovestock. These types of fences may be best in holding spaces or when behind a secondary barrier. 
+
+Rhinoceros enjoy shallow pools or mud pits to roll around in. These features, along with shade structures and sprinklers allow them to escape the heat. Like other warm-climate species rhinos require indoor shelters for colder months."
 
 
 ## Variants
