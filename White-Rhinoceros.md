@@ -27,7 +27,7 @@ White rhinoceros are considered peaceful unless provoked making them common for 
 
 Similar to elephants, rhinos require strong impenetrable fences or ditches to deter escapes and zoo guests. Using pillars with one-block gaps can also keep adult rhinos inside, however may not hold juveniles or some hoovestock. These types of fences may be best in holding spaces or when behind a secondary barrier. 
 
-Rhinoceros enjoy shallow pools or mud pits to roll around in. These features, along with shade structures and sprinklers allow them to escape the heat. Like other warm-climate species rhinos require indoor shelters for colder months."
+Rhinoceros enjoy shallow pools or mud pits to roll around in. These features, along with shade structures and sprinklers allow them to escape the heat. Like other warm-climate species rhinos require indoor shelters for colder months.
 
 
 ## Variants
