@@ -1,3 +1,5 @@
+The **White Rhinoceros** is a pachyderm native to Africa.
+
 ## Spawning and taming
 White rhinoceros are [[rare|Animal-stats#rarity]] spawns in [[dry savanna biomes|List-of-animals-by-biome#dry-savanna]]. They spawn in groups of 2-3. Males have a 25% chance of spawning, and they are not sexually dimorphic.
 
