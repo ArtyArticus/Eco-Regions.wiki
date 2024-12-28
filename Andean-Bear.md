@@ -1,4 +1,4 @@
-**Andean Bears** are a species of Short-Faced bear native to South America.
+**Andean Bears** are a species of bear native to South America. They are the last species of the short-faced bears.
 
 ## Spawning and taming
 Andean bears are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] & [[tropical alpine biomes|List-of-animals-by-biome#tropical alpine]]. They spawn individually. Males and females are equally likely to spawn and are not sexually dimorphic.
