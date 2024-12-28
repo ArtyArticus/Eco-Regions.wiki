@@ -1,3 +1,5 @@
+The Bush Dog is a highly social and cooperative species, living in packs that can include up to 12 individuals. They communicate through various vocalizations, helping them coordinate hunts and maintain strong social bonds. Bush Dog are increasingly more common in AZA & BIAZA facilities - be sure to look out for them on your zoo travels!
+
 ## Spawning and taming
 Bush dogs are [[super rare|Animal-stats#rarity]] spawns in [[wet rainforest biomes|List-of-animals-by-biome#wet rainforest]]. They always spawn in groups of 2-3. Male bush dogs have a 25% chance of spawning and are not sexually dimorphic.
 
