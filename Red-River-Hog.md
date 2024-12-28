@@ -1,3 +1,5 @@
+Red River Hogs are a species of Wild Pig native to Africa.
+
 ## Spawning and taming
 Red river hogs are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest biomes|List-of-animals-by-biome#wet-rainforest]] .They spawn in groups of 2-3. Males have a 25% chance of spawning, and they are not sexually dimorphic.
 
