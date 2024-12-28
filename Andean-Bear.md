@@ -1,4 +1,4 @@
-The Andean Bear is the last of the short faced bears, with its closest living relative being the Giant Panda of Asia. These wonders are the biggest land predators of South America, with males weighting 340 pounds, or, 154 kilos, and females rarely growing heavier than 180 pounds, or 81 kilos. These creatures can even create nests up in trees to snuggle up and sleep at night.
+Andean Bears are a species of Short-Faced bear native to South America.
 
 ## Spawning and taming
 Andean bears are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] & [[tropical alpine biomes|List-of-animals-by-biome#tropical alpine]]. They spawn individually. Males and females are equally likely to spawn and are not sexually dimorphic.
