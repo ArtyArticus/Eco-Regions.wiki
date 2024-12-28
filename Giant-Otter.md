@@ -1,3 +1,5 @@
+**Giant Otter** are a species of otter native to South America.
+
 ## Spawning and taming
 Giant otters are [[rare|Animal-stats#rarity]] spawns in [[slow freshwater biomes|List-of-animals-by-biome#slow-freshwater]]. They always spawn in groups of 2. Male & female giant otters have an equal chance of spawning and are not sexually dimorphic.
 
