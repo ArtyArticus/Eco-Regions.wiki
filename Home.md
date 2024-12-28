@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/e55ecb9d-11c6-4f3a-9a99-8567489fcbbf)
+
 # Welcome!
 
 This is the **official Eco - Regions wiki**! It is maintained by Crossy, and (should) contain accurate information on the mod.
