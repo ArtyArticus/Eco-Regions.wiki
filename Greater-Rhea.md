@@ -1,4 +1,4 @@
-These birds, although flightless, have unusually large wings for their class, however, they have a use in the bird’s balance, like an airplane rudder. They are extremely territorial birds, rhea owners will often have to use trashcan lids as shields and demonstrate dominance over these birds. These ratites are also used in farming for meat, feather and oils, with other parts also being used for other uses.
+**Greater Rhea** are a species of ratite native to South America.
 
 ## Spawning and taming
 Greater rhea are an [[uncommon|Animal-stats#rarity]] spawn in [[dry grassland biomes|List-of-animals-by-biome#dry-savanna]]. They spawn in groups of 1-4 individuals. Males are rarer thank females, with only a 25% chance of spawning. Greater rhea are not sexually dimorphic.
