@@ -12,7 +12,7 @@ African cape porcupines can be tamed with [[herbivore kibble|Animal-stats#kibble
 
 
 ## Care
-African cape porcupines have 6 hearts (12 points) of health, can deal 1.5 hearts (3 points) of damage, and drop 1 [[medium meat|Items#medium meat]] upon death. 
+African cape porcupines have 5 hearts (10 points) of health, can deal 1.5 hearts (3 points) of damage, and drop 1 [[medium meat|Items#medium meat]] upon death. 
 
 African cape porcupines are [[medium|animal-stats#Size]] animals with simple food needs. They eat a [[herbivore|Diets#herbivore]] diet.
 
