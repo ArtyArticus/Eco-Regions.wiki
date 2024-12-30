@@ -6,7 +6,7 @@ The mongoose is a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperamen
 Mongoose can be tamed with [[carnivore kibble|Animal-stats#carnivore kibble]].
 
 ## Care
-Mongoose have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [[small meat|Items#small meat]] upon death.
+Mongoose have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [[small meat|Items#small meat]] upon death.
 
 Mongoose are [[tiny|Animal-stats#size]] animals with modest food needs. They eat a [[small carnivore diet|Animal-stats#small-carnivore]], consisting of small animal prey.
 
