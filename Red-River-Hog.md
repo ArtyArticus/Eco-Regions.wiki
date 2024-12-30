@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/8e882455-96c5-428f-9cf2-fb846a9e39f1)
+_(Image by LuzimBR)_
 **Red River Hogs** are a species of Wild Pig native to Africa.
 
 ## Spawning and taming
