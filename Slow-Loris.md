@@ -6,7 +6,7 @@ The slow loris is a [[slow|Animal-stats#speed]], [[timid|Animal-stats#temperment
 Slow loris can be tamed with [[omnivore kibble|Animal-stats#kibble]].
 
 ## Care
-Slow loris have 4 hearts (8 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[small meat|Items#small meat]] upon death. 
+Slow loris have 3 hearts (6 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[small meat|Items#small meat]] upon death. 
 
 Slow loris are [[small|Animal-stats#size]] animals with modest food needs. They eat an [[omnvore diet|Animal-stats#omnivore]] diet.
 
