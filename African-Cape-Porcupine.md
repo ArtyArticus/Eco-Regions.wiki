@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/aa254033-75ce-40b9-890c-67808f410443)
+![image](https://github.com/user-attachments/assets/7b56f67e-0ac0-4371-91fc-b05666f5285a)
 _(Image by LuzimBR)_
 
 ## Spawning and taming
