@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/aa254033-75ce-40b9-890c-67808f410443)
+_(Image by LuzimBR)_
 
 ## Spawning and taming
 African cape porcupines are [[uncommon|Animal-stats#rarity]] spawns in [[hot desert|List-of-animals-by-biome#hot desert]] & [[dry savanna biomes|List-of-animals-by-biome#dry savanna]]. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
