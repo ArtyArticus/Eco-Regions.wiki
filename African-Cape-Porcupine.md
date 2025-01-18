@@ -4,7 +4,7 @@ _(Image by LuzimBR)_
 ## Spawning and taming
 African cape porcupines are [[uncommon|Animal-stats#rarity]] spawns in [[hot desert|List-of-animals-by-biome#hot desert]] & [[dry savanna biomes|List-of-animals-by-biome#dry savanna]]. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The porcupines are a [[medium|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit.
+The porcupines are a [[medium-speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit.
 
 African cape porcupines can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]].
 
