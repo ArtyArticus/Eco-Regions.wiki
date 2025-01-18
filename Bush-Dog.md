@@ -3,7 +3,7 @@
 ## Spawning and taming
 Bush dogs are [[super rare|Animal-stats#rarity]] spawns in [[wet rainforest biomes|List-of-animals-by-biome#wet rainforest]]. They always spawn in groups of 2-3. Male bush dogs have a 25% chance of spawning and are not sexually dimorphic.
 
-The bush dog is a [[medium|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
+The bush dog is a [[medium|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
 Bush dogs can be tamed with [[carnivore kibble|Animal-stats#carnivore kibble]].
 
