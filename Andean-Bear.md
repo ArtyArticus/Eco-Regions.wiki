@@ -3,7 +3,7 @@
 ## Spawning and taming
 Andean bears are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] & [[tropical alpine biomes|List-of-animals-by-biome#tropical alpine]]. They spawn individually. Males and females are equally likely to spawn and are not sexually dimorphic.
 
-Andean bears are a [[medium-speed|Animal-stats#speed]], [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, elephants will ignore players and return to their regular behavior.
+Andean bears are a [[medium|Animal-stats#speed]] speed, [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, elephants will ignore players and return to their regular behavior.
 
 Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue these quick, territorial predators. Andean bears can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]]. 
 
