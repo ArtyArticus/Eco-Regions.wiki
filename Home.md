@@ -5,9 +5,9 @@
 
 This is the **official Eco - Regions wiki**! It is maintained by Crossy, and (should) contain accurate information on the mod.
 
-Looking around the wiki, you may find empty or missing pages. This is intended! Information will not be updated until it has made a public release or reveal. :) Enjoy speculating on anything that may be `REDACTED`!
+Looking around the wiki, you may find empty or missing pages. This is intended! Information will not be updated until it has made a public release or reveal. Enjoy speculating on anything that may be `REDACTED`!
 
-Both Eco and the Wiki are WIPs at the moment, for the reason of, we are lazy developers and most of the time its just 2 of us :) SO, if you see missing babies, pages, links, images or outdated models please do not report it as a bug, cuz we know already xD
+Both Eco and the Wiki are WIPs at the moment, for the reason of, we are lazy developers and most of the time its just 2 of us, so if you see missing babies, pages, links, images or outdated models please do not report it as a bug, as we are most likely already aware.
 
 ## How to download
 Versions needed:
