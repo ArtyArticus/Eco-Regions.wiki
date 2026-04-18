@@ -2,7 +2,11 @@
 
 # **[[Animals|List-of-all-animals]]**
 - [[Eco Regions 1.0]]
-- [[Eco Regions 1.0]]
+- [[Eco Regions 1.5]]
+- [[Eco Regions 2.0]]
+- [[Eco Regions 2.5]]
+- [[Eco Regions 3.0]]
+- [[Ambients]]
 
 ### [[Blocks]]
 
