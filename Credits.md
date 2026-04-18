@@ -9,13 +9,12 @@
 ### Arzher
 **Arzher** is a texturer. He is a veteran team member. He is also a team member of ZAWA.
 
+### LleoZCL
+**Lleo** is a texturer. He is a veteran team member. He is also a team member of ZAWA.
+
 # Retired team members
 
-### LleoZCL
-**Lleo** was a modeller & texturer for Eco Regions.
-
 ### Pumpkinedpatch
-
 **Pumpkin** was an artist, they worked on Pixelart for the add-on and item textures.
 
 ### SpiggitySpag
