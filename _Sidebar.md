@@ -1,17 +1,13 @@
 ### **[[Home]]**
 
 # **[[Animals|List-of-all-animals]]**
-- [[African Cape Porcupine]]
-- [[Andean Bear]]
-- [[Blackbuck]]
-- [[Bush Dog]]
-- [[Giant Otter]]
-- [[Greater Rhea]]
-- [[Mongoose]]
-- [[Slow Loris]]
-- [[Red River Hog]]
-- [[Red-Legged Seriema]]
-- [[White Rhinoceros]]
+- [[Eco Regions 1.0]]
+- [[Eco Regions 1.0]]
 
-# **[[Ambients|List-of-all-animals]]**
-- [[Peacock Bass]]
+### [[Blocks]]
+
+### [[Items]]
+- [[Animal drops|Items#animal-drops]]
+- [[Ambient Buckets|Items#feeder-items]]
+
+[[Credits]] & [[Other Addons]]
