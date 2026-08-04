@@ -5,11 +5,11 @@ Eco Regions 1.0 is the first official release of Eco Regions. It was worked on b
 # Roster
 
 * [[Andean Bear]]
-* [[African Cape Porcupine]]
-* [[Bush Dog]]
-* [[Slow Loris]] (Pygmy, Bengal)
-* [[Mongoose]] (Egyptian, Banded, Yellow, Narrow Striped)
-* [[Red River Hog]]
-* [[Giant Otter]]
 * [[Greater Rhea]]
+* [[Giant Otter]]
+* [[Bush Dog]]
+* [[African Cape Porcupine]]
 * [[Blackbuck]]
+* [[Red River Hog]]
+* [[Mongoose]] (Egyptian, Banded, Yellow, Narrow Striped)
+* [[Slow Loris]] (Pygmy, Bengal)
