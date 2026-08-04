@@ -1,7 +1,7 @@
 _(image by: )_
 
 
-The **Giant Otter** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [mustelid](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#canine) native to [[South America|List-of-animals-by-region#south-america]].
+The **Giant Otter** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [mustelid](https://github.com/ArtyArticus/EcoRegions/wiki/List-of-animals-by-type#canines-and-doglike-animals) native to [[South America|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
 Giant otters are a [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[slow fresh water|List-of-animals-by-biome#slow-fresh-water]] biomes. They spawn in pairs. Male and females are equally likely to spawn, and are not sexually dimorphic.
